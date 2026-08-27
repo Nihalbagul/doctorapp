@@ -285,5 +285,3 @@ has at least one corresponding test.
   interface is already there, just backed by `console` today.
 - Localizing the generated mock content itself, if demonstrating full-surface i18n (rather than
   chrome/navigation) becomes a goal.
-#   d o c t o r a p p  
- 
