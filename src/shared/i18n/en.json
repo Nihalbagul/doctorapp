@@ -1,0 +1,70 @@
+{
+  "common": {
+    "search": "Search",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "loading": "Loading...",
+    "seeAll": "See all"
+  },
+  "tabs": {
+    "consultations": "Consultations",
+    "shop": "Shop",
+    "healthRecords": "Health Records",
+    "settings": "Settings"
+  },
+  "consultations": {
+    "title": "Find a Doctor",
+    "searchPlaceholder": "Search doctors, specialties...",
+    "filters": "Filters",
+    "upcoming": "Upcoming Consultations",
+    "noUpcoming": "No upcoming consultations",
+    "bookNow": "Book Now",
+    "availableSlots": "Available Slots",
+    "confirmBooking": "Confirm Booking",
+    "cancelBooking": "Cancel Booking",
+    "bookingConfirmed": "Booking confirmed",
+    "bookingQueued": "You're offline — booking will sync automatically",
+    "slotExpired": "This slot has expired",
+    "slotAlreadyBooked": "This slot is already booked",
+    "slotOverlaps": "You already have a consultation at this time"
+  },
+  "shop": {
+    "title": "Shop",
+    "searchPlaceholder": "Search products...",
+    "cart": "Cart",
+    "wishlist": "Wishlist",
+    "checkout": "Checkout Summary",
+    "addToCart": "Add to Cart",
+    "outOfStock": "Out of stock",
+    "emptyCart": "Your cart is empty",
+    "emptyWishlist": "Your wishlist is empty",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "shipping": "Shipping",
+    "tax": "Tax",
+    "total": "Total"
+  },
+  "healthRecords": {
+    "title": "Health Records",
+    "searchPlaceholder": "Search records, tags...",
+    "noRecords": "No health records found",
+    "labReport": "Lab Report",
+    "prescription": "Prescription",
+    "consultation": "Consultation",
+    "vaccination": "Vaccination",
+    "allergy": "Allergy"
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Theme",
+    "language": "Language",
+    "featureFlags": "Feature Flags"
+  },
+  "errors": {
+    "sessionExpired": "Your session has expired",
+    "sessionExpiredBody": "Please sign in again to continue.",
+    "reSignIn": "Sign in again"
+  }
+}

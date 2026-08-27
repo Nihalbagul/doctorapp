@@ -1,0 +1,28 @@
+appId: com.anonymous.doctorapp
+---
+# End-to-end booking flow: search -> doctor details -> pick slot -> confirm ->
+# see it in Upcoming -> cancel. Run against a build with
+# EXPO_PUBLIC_FAILURE_RATE=0 (see .env.example) for a deterministic pass —
+# the fake network client's injected chaos is exactly what this flow is not
+# trying to assert on. "Dr. Vivaan Sharma" is always the first row of the
+# unfiltered doctor list because mock data generation is seeded (see README).
+- launchApp:
+    clearState: true
+- assertVisible: "Find a Doctor"
+- tapOn: "Dr. Vivaan Sharma"
+- assertVisible: "Available Slots"
+- tapOn:
+    text: "^\\d{1,2}:\\d{2} (AM|PM)$"
+- tapOn: "Book Now"
+- assertVisible: "Patient Name"
+- tapOn: "Enter patient name"
+- inputText: "Maestro Test Patient"
+- hideKeyboard
+- tapOn: "Confirm Booking"
+- assertVisible: "Dr. Vivaan Sharma"
+# The row shows a "Pending sync" badge (no Cancel button) for a brief moment
+# right after confirming, until the bookings-list refetch replaces it with
+# the confirmed entry — wait for the real Cancel button rather than racing it.
+- assertVisible: "Cancel"
+- tapOn: "Cancel"
+- assertVisible: "No upcoming consultations"

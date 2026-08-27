@@ -1,0 +1,70 @@
+{
+  "common": {
+    "search": "खोजें",
+    "retry": "पुनः प्रयास करें",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "close": "बंद करें",
+    "loading": "लोड हो रहा है...",
+    "seeAll": "सभी देखें"
+  },
+  "tabs": {
+    "consultations": "परामर्श",
+    "shop": "दुकान",
+    "healthRecords": "स्वास्थ्य रिकॉर्ड",
+    "settings": "सेटिंग्स"
+  },
+  "consultations": {
+    "title": "डॉक्टर खोजें",
+    "searchPlaceholder": "डॉक्टर, विशेषज्ञता खोजें...",
+    "filters": "फ़िल्टर",
+    "upcoming": "आगामी परामर्श",
+    "noUpcoming": "कोई आगामी परामर्श नहीं",
+    "bookNow": "अभी बुक करें",
+    "availableSlots": "उपलब्ध समय",
+    "confirmBooking": "बुकिंग की पुष्टि करें",
+    "cancelBooking": "बुकिंग रद्द करें",
+    "bookingConfirmed": "बुकिंग की पुष्टि हो गई",
+    "bookingQueued": "आप ऑफ़लाइन हैं — बुकिंग अपने आप सिंक हो जाएगी",
+    "slotExpired": "यह समय समाप्त हो चुका है",
+    "slotAlreadyBooked": "यह समय पहले से बुक है",
+    "slotOverlaps": "इस समय आपका पहले से एक परामर्श है"
+  },
+  "shop": {
+    "title": "दुकान",
+    "searchPlaceholder": "उत्पाद खोजें...",
+    "cart": "कार्ट",
+    "wishlist": "इच्छा सूची",
+    "checkout": "चेकआउट सारांश",
+    "addToCart": "कार्ट में जोड़ें",
+    "outOfStock": "स्टॉक में नहीं",
+    "emptyCart": "आपकी कार्ट खाली है",
+    "emptyWishlist": "आपकी इच्छा सूची खाली है",
+    "subtotal": "उप-योग",
+    "discount": "छूट",
+    "shipping": "शिपिंग",
+    "tax": "कर",
+    "total": "कुल"
+  },
+  "healthRecords": {
+    "title": "स्वास्थ्य रिकॉर्ड",
+    "searchPlaceholder": "रिकॉर्ड, टैग खोजें...",
+    "noRecords": "कोई स्वास्थ्य रिकॉर्ड नहीं मिला",
+    "labReport": "लैब रिपोर्ट",
+    "prescription": "प्रिस्क्रिप्शन",
+    "consultation": "परामर्श",
+    "vaccination": "टीकाकरण",
+    "allergy": "एलर्जी"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "theme": "थीम",
+    "language": "भाषा",
+    "featureFlags": "फ़ीचर फ़्लैग"
+  },
+  "errors": {
+    "sessionExpired": "आपका सत्र समाप्त हो गया है",
+    "sessionExpiredBody": "जारी रखने के लिए कृपया पुनः साइन इन करें।",
+    "reSignIn": "पुनः साइन इन करें"
+  }
+}
